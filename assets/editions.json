@@ -1,0 +1,114 @@
+[
+  {
+    "id": "night-archive",
+    "name": "Night archive",
+    "language": "en",
+    "screen": "ticket",
+    "substitute": "book",
+    "scale": 1,
+    "budget": 0.09,
+    "delay": 90,
+    "blocks": [
+      {
+        "id": "museum",
+        "role": "mast",
+        "copy": {
+          "en": "NIGHT ARCHIVE",
+          "el": "ΝΥΧΤΑ"
+        }
+      },
+      {
+        "id": "object",
+        "role": "title",
+        "copy": {
+          "en": "FIELD STUDIES",
+          "el": "ΜΕΛΕΤΕΣ"
+        }
+      },
+      {
+        "id": "number",
+        "role": "index",
+        "copy": {
+          "en": "ROOM 204",
+          "el": "ΑΙΘΟΥΣΑ 204"
+        }
+      },
+      {
+        "id": "label",
+        "role": "body",
+        "copy": {
+          "en": "A selection of working drawings from the north gallery. Pencil marks record the position of each borrowed instrument.",
+          "el": "Σχέδια εργασίας και σημειώσεις από τη βόρεια αίθουσα."
+        }
+      },
+      {
+        "id": "credit",
+        "role": "footer",
+        "copy": {
+          "en": "Window Editions / Collection 04",
+          "el": "Εκδόσεις / Συλλογή 04"
+        }
+      },
+      {
+        "id": "afterword",
+        "role": "title",
+        "copy": {
+          "en": "INDEX",
+          "el": "ΕΥΡΕΤΗΡΙΟ"
+        }
+      }
+    ]
+  },
+  {
+    "id": "long-label",
+    "name": "Long cabinet label",
+    "language": "en",
+    "screen": "label",
+    "substitute": "desk",
+    "scale": 1,
+    "budget": 0.13,
+    "delay": 160,
+    "blocks": [
+      {
+        "id": "series",
+        "role": "mast",
+        "copy": {
+          "en": "INSTRUMENT ROOM",
+          "el": "ΑΙΘΟΥΣΑ ΟΡΓΑΝΩΝ"
+        }
+      },
+      {
+        "id": "caption",
+        "role": "title",
+        "copy": {
+          "en": "LIGHT AND GLASS COLLECTION",
+          "el": "ΣΥΛΛΟΓΗ ΓΥΑΛΙΟΥ"
+        }
+      },
+      {
+        "id": "catalog",
+        "role": "index",
+        "copy": {
+          "en": "1790 2048",
+          "el": "1790 2048"
+        }
+      },
+      {
+        "id": "notes",
+        "role": "body",
+        "copy": {
+          "en": "Light passes through the numbered glass plates. Handle the originals by their mounts.",
+          "el": "Το φως περνά από τις γυάλινες πλάκες."
+        }
+      },
+      {
+        "id": "private",
+        "role": "footer",
+        "copy": {
+          "en": "North store",
+          "el": "Βόρεια αποθήκη"
+        }
+      }
+    ]
+  }
+]

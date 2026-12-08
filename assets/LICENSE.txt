@@ -1,0 +1,1 @@
+FontWindow Latin, Greek and Figures are original, synthetic grid drawings made for this project. The author dedicates these outlines and the delivered TrueType fonts to the public domain under CC0 1.0 Universal. You may use, modify and redistribute them. No third-party font was used as input.

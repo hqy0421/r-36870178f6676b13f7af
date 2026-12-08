@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FontWindow | Gallery editions</title>
+  <link rel="stylesheet" href="/desk/workbench.css">
+  <script type="module" src="/desk/app.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="title-lockup">
+      <h1>FontWindow</h1>
+      <p>Gallery editions</p>
+    </div>
+    <nav aria-label="Workbench views">
+      <button type="button" data-open="compose">Compose</button>
+      <button type="button" data-open="atlas">Type atlas</button>
+      <button type="button" data-open="rack">Print rack</button>
+    </nav>
+  </header>
+  <main>
+    <p id="error" class="error" hidden></p>
+    <section data-view="compose" aria-label="Compose an edition">
+      <div class="layout">
+        <aside class="controls">
+          <h2>Edition settings</h2>
+          <div id="editor"></div>
+          <div class="actions work-actions">
+            <button id="measure" type="button" class="primary">Measure edition</button>
+            <button id="print" type="button" disabled>Print to rack</button>
+          </div>
+          <p id="status" role="status">Unmeasured</p>
+        </aside>
+        <section class="stage" aria-labelledby="caption">
+          <h2 id="caption">Paper preview</h2>
+          <div class="stage-bed">
+            <article class="paper" id="paper" aria-label="Edition paper"></article>
+          </div>
+        </section>
+      </div>
+      <section class="reading" aria-labelledby="reading-heading">
+        <h2 id="reading-heading">Measurement</h2>
+        <div id="reading"></div>
+      </section>
+    </section>
+    <section data-view="atlas" hidden>
+      <h2>Type atlas</h2>
+      <div id="atlas"></div>
+    </section>
+    <section data-view="rack" hidden>
+      <h2>Print rack</h2>
+      <div id="shelf"></div>
+    </section>
+  </main>
+</body>
+</html>
