@@ -28,9 +28,11 @@
           <div id="editor"></div>
           <div class="actions work-actions">
             <button id="measure" type="button" class="primary">Measure edition</button>
-            <button id="print" type="button" disabled>Print to rack</button>
+            <button id="print" type="button" class="primary"
+              title="Checks both the Cabinet label (柜签) and Ticket column (票签) layouts and prints the whole set">Print to rack</button>
           </div>
           <p id="status" role="status">Unmeasured</p>
+          <div id="print-set" class="print-set" aria-live="polite"></div>
         </aside>
         <section class="stage" aria-labelledby="caption">
           <h2 id="caption">Paper preview</h2>

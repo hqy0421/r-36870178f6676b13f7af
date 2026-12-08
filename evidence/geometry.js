@@ -59,6 +59,9 @@ export class PaperSurface {
       fontFamily: substitute.stack,
     })
     paper.lang = draft.language
+    paper.dataset.screen = draft.screen
+    paper.dataset.paperWidth = String(screen.width)
+    paper.dataset.paperHeight = String(screen.height)
     this.nodes.clear()
     const sheet = document.createDocumentFragment()
     for (const block of activeBlocks(draft)) {

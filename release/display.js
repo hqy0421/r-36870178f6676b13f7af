@@ -49,9 +49,16 @@ export class DisplayPress {
       })
       return {
         run: record.run,
+        screen: record.draft.screen,
+        paper: { width: Math.round(footprint.paper.width), height: Math.round(footprint.paper.height) },
         mounted: tickets.map(ticket => ticket.id),
         changedLines: drift.map(block => block.id),
         blocks: footprint.blocks.length,
+        lineCounts: footprint.blocks.map(block => ({
+          id: block.id,
+          count: block.lineCount,
+          visibleLines: block.visibleLines,
+        })),
       }
     } finally {
       if (!committed) delivery.dispose()
